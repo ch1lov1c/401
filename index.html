@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Автосервис GARAGE401 в Королёве — ремонт автомобилей</title>
+<title>Автосервис в Королёве GARAGE401: ремонт и диагностика автомобилей</title>
 <meta name="description" content="Автосервис GARAGE401 в Королёве: диагностика, ремонт двигателя, ходовой, АКПП и МКПП. Ежедневно 09:00–21:00. ул. Академика Легостаева, 2. Звоните: +7 967 009-98-42.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="GARAGE401">
-<meta property="og:title" content="Автосервис GARAGE401 в Королёве — ремонт автомобилей">
+<meta property="og:title" content="Автосервис в Королёве GARAGE401: ремонт и диагностика автомобилей">
 <meta property="og:description" content="Автосервис GARAGE401 в Королёве: диагностика, ремонт двигателя, ходовой, АКПП и МКПП. Ежедневно 09:00–21:00. ул. Академика Легостаева, 2.">
 <meta property="og:url" content="https://garage401.ru/">
 <meta property="og:image" content="https://garage401.ru/og-cover.jpg">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://garage401.ru/">
-<link rel="preload" as="image" href="hero-garage.webp" fetchpriority="high">
+<link rel="preload" as="image" href="hero-garage.webp" imagesrcset="hero-garage-960.webp 960w, hero-garage.webp 1800w" imagesizes="100vw" fetchpriority="high">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#bd1823">
 
@@ -803,8 +803,127 @@ body{animation:pagein .75s cubic-bezier(.2,.7,.2,1) backwards}
 }
 @media(max-width:760px){#business.band ul{grid-template-columns:1fr}.advw{row-gap:32px}}
 </style>
+
+<style id="responsive-device-fixes">
+/* Mobile and narrow-screen resilience */
+html,body{max-width:100%;overflow-x:hidden}
+@media(max-width:1100px){.hdr .hphone{display:none!important}}
+.wks,.ct,.realph{min-width:0}
+.wks{grid-template-columns:repeat(3,minmax(0,1fr))}
+.wk{min-width:0}
+@media(max-width:980px){
+  .wks{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(min-width:761px) and (max-width:900px){
+  .ct{grid-template-columns:minmax(0,1fr)}
+  .ct-l,.ct-r{min-width:0}
+}
+@media(max-width:760px){
+  .wrap{width:100%;max-width:100%;padding-inline:16px}
+  .hdr .wrap{width:100%;padding-inline:16px;gap:12px;justify-content:space-between}
+  .logo{flex:0 1 auto;min-width:0;max-width:calc(100% - 58px)}
+  .logo img{display:block;width:auto;height:46px;max-width:100%;object-fit:contain;object-position:left center}
+  .burger{flex:0 0 46px;margin-left:auto}
+  .wks{grid-template-columns:minmax(0,1fr);width:100%}
+  .wk{width:100%;min-width:0;padding:24px 18px}
+  .wk-car,.wk h3,.wk p,.wk-tag,.wk-f,.wk-more{min-width:0;overflow-wrap:anywhere}
+  .wk h3{margin:28px 0 12px}
+  .wk-ph img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+  .realph{grid-template-columns:minmax(0,1fr);gap:20px;width:100%}
+  .realph figure{min-width:0;width:100%}
+  .realph img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;filter:none}
+  .realph figcaption{font-size:12px;line-height:1.45;overflow-wrap:anywhere}
+  .ct,.ct>*{min-width:0;width:100%}
+  .ct-l,.ct-r{min-width:0}
+  .ct-l{padding-inline:20px}
+  .ct-r{padding-inline:20px}
+}
+@media(max-width:380px){
+  .wrap{padding-inline:14px}
+  .hdr .wrap{padding-inline:14px;gap:10px}
+  .logo img{height:44px;max-width:calc(100vw - 82px)}
+  .burger{width:42px;height:42px;flex-basis:42px}
+  .wk{padding-inline:14px}
+  .realph figcaption{font-size:11px}
+}
+</style>
+
+<script>document.documentElement.classList.add('has-js','loader-active');</script>
+<style id="speedometer-loader-css">
+.page-loader{display:none;position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;z-index:9999;place-items:center;overflow:hidden;background:#0d0d0c;color:#f2f0ec;opacity:1;visibility:visible;transition:opacity .42s ease,visibility .42s ease}
+html.has-js .page-loader{display:grid}
+.page-loader.is-out{opacity:0;visibility:hidden;pointer-events:none}
+html.loader-active,html.loader-active body{overflow:hidden}
+.loader-panel{width:min(380px,calc(100vw - 40px));padding:26px 26px 24px;border:1px solid rgba(242,240,236,.16);background:linear-gradient(145deg,#171716,#0d0d0c 70%);box-shadow:0 24px 90px rgba(0,0,0,.55);text-align:center}
+.loader-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid rgba(242,240,236,.14)}
+.loader-brand{font:600 17px/1 var(--disp);letter-spacing:.06em}.loader-brand em{font-style:normal;color:var(--red2)}
+.loader-kicker{font:500 10px/1 var(--mono);letter-spacing:.13em;color:var(--tx3)}
+.loader-gauge{display:block;width:min(280px,75vw);height:auto;margin:26px auto -4px;overflow:visible}
+.loader-arc{fill:none;stroke:#333330;stroke-width:9;stroke-linecap:round}
+.loader-arc-fill{fill:none;stroke:var(--red2);stroke-width:9;stroke-linecap:round;stroke-dasharray:276.5;stroke-dashoffset:276.5;filter:drop-shadow(0 0 7px rgba(224,36,47,.35))}
+.loader-ticks{fill:none;stroke:#77756f;stroke-width:2;stroke-linecap:round}
+.loader-needle{transition:opacity .12s linear}
+.loader-needle line{stroke:#f2f0ec;stroke-width:3.2;stroke-linecap:round}
+.loader-hub{fill:var(--red2);stroke:#f2f0ec;stroke-width:2}
+.loader-readout{display:flex;justify-content:center;align-items:baseline;gap:8px;margin-top:-2px}
+.loader-readout strong{font:500 32px/.95 var(--disp);letter-spacing:.03em;font-variant-numeric:tabular-nums}
+.loader-readout span{font:500 10px/1 var(--mono);letter-spacing:.1em;color:var(--tx3)}
+.loader-caption{margin-top:18px;font:500 11px/1.4 var(--mono);letter-spacing:.11em;color:var(--tx2);text-transform:uppercase}
+.loader-progress{height:2px;margin-top:16px;background:#2b2b29;overflow:hidden}
+.loader-progress i{display:block;width:8%;height:100%;background:var(--red2);box-shadow:0 0 12px rgba(224,36,47,.6);transition:width .15s linear}
+@media(prefers-reduced-motion:reduce){.page-loader,.loader-arc-fill,.loader-needle,.loader-progress i{transition:none!important}}
+</style>
+
 </head>
 <body>
+<div class="page-loader" id="page-loader" role="status" aria-label="Загрузка сайта GARAGE401">
+  <div class="loader-panel">
+    <div class="loader-head"><span class="loader-brand">GARAGE<em>401</em></span><span class="loader-kicker">ЗАПУСК СИСТЕМ</span></div>
+    <svg class="loader-gauge" viewBox="0 0 220 140" aria-hidden="true">
+      <path class="loader-arc" d="M22 118 A88 88 0 0 1 198 118"/>
+      <path class="loader-arc-fill" id="loader-arc-fill" d="M22 118 A88 88 0 0 1 198 118"/>
+      <path class="loader-ticks" d="M31 111l9-2M48 68l8 5M79 39l5 9M110 29v10M141 39l-5 9M172 68l-8 5M189 111l-9-2"/>
+      <g class="loader-needle" id="loader-needle" transform="rotate(-95 110 118)"><line x1="110" y1="118" x2="110" y2="52"/><circle class="loader-hub" cx="110" cy="118" r="7"/></g>
+    </svg>
+    <div class="loader-readout"><strong id="loader-speed">00</strong><span>КМ/Ч</span></div>
+    <div class="loader-caption">Подготавливаем мастерскую</div>
+    <div class="loader-progress"><i id="loader-progress-fill"></i></div>
+  </div>
+</div>
+<script>
+(()=>{
+  const screen=document.getElementById('page-loader');
+  if(!screen)return;
+  const needle=document.getElementById('loader-needle');
+  const arc=document.getElementById('loader-arc-fill');
+  const speed=document.getElementById('loader-speed');
+  const bar=document.getElementById('loader-progress-fill');
+  const start=performance.now();
+  let ended=false,raf=0;
+  const animate=()=>{
+    if(ended)return;
+    const p=Math.min((performance.now()-start)/1250,1);
+    needle.setAttribute('transform',`rotate(${-95+190*p} 110 118)`);
+    speed.textContent=String(Math.round(120*p)).padStart(2,'0');
+    arc.style.strokeDashoffset=String(276.5*(1-p));
+    bar.style.width=`${8+82*p}%`;
+    raf=requestAnimationFrame(animate);
+  };
+  raf=requestAnimationFrame(animate);
+  const finish=()=>{
+    if(ended)return;ended=true;cancelAnimationFrame(raf);
+    const wait=Math.max(0,560-(performance.now()-start));
+    setTimeout(()=>{
+      speed.textContent='120';arc.style.strokeDashoffset='0';bar.style.width='100%';
+      screen.classList.add('is-out');document.documentElement.classList.remove('loader-active');
+      setTimeout(()=>screen.remove(),480);
+    },wait);
+  };
+  if(document.readyState==='complete')finish();else window.addEventListener('load',finish,{once:true});
+  setTimeout(finish,2600);
+})();
+</script>
+
 
 <header class="hdr" id="hdr">
   <div class="wrap">
@@ -831,7 +950,7 @@ body{animation:pagein .75s cubic-bezier(.2,.7,.2,1) backwards}
 <main id="top">
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-img"><img src="hero-garage.webp" alt="Чёрная ретро-Волга в боксе мастерской GARAGE401 с включёнными стоп-сигналами" decoding="async" width="1800" height="1048" fetchpriority="high"></div>
+  <div class="hero-img"><img src="hero-garage.webp" srcset="hero-garage-960.webp 960w, hero-garage.webp 1800w" sizes="100vw" alt="Чёрная ретро-Волга в боксе мастерской GARAGE401 с включёнными стоп-сигналами" decoding="async" width="1800" height="1048" fetchpriority="high"></div>
     <div class="wrap">
     <div class="hero-txt">
       <h1 class="disp">Меняем<br>представление<br><span class="red">о ремонте</span></h1>
@@ -1139,7 +1258,7 @@ body{animation:pagein .75s cubic-bezier(.2,.7,.2,1) backwards}
 <details class="kc" data-img="2" id="category-13"><summary><span class="kc-t">Автоэлектрика</span><i aria-hidden="true"></i></summary><div class="kc-body"><div class="kc-photo"></div><ul><li id="work-13-01">Ремонт электрики</li><li id="work-13-02">Замена лампы ближнего света</li><li id="work-13-03">Замена задних ламп</li><li id="work-13-04">Замена лампы заднего хода</li><li id="work-13-05">Ремонт генератора</li><li id="work-13-06">Замена лампы стоп-сигнала</li><li id="work-13-07">Замена лампы поворотника</li><li id="work-13-08">Замена АКБ</li><li id="work-13-09">Замена катушки зажигания</li><li id="work-13-10">Замена стартера</li><li id="work-13-11">Установка магнитолы</li><li id="work-13-12">Установка видеорегистратора</li><li id="work-13-13">Замена датчика ABS</li><li id="work-13-14">Установка камеры заднего вида</li><li id="work-13-15">Замена мотора отопителя</li><li id="work-13-16">Установка сигнализации</li><li id="work-13-17">Установка сигнализации с автозапуском</li><li id="work-13-18">Адаптация сцепления</li></ul></div></details>
 </div>
       <div class="svc-vis reveal" id="svis">
-        <img src="catalog-engine.webp" alt="Шаровая опора и тормозной диск в работе" decoding="async" loading="lazy" width="1200" height="540"><img class="on" src="catalog-workshop.webp" alt="Двигатель на стенде в мастерской" decoding="async" loading="lazy" width="1200" height="1200"><img src="work-bmw.webp" alt="Диагностический сканер: поток данных" decoding="async" loading="lazy" width="1200" height="900"><img src="work-sorento.webp" alt="Автомобиль в боксе мастерской" decoding="async" loading="lazy" width="1200" height="540">
+        <img src="catalog-engine.webp" srcset="catalog-engine-480.webp 480w, catalog-engine-800.webp 800w, catalog-engine.webp 1200w" sizes="(max-width: 760px) 100vw, 30vw" alt="Шаровая опора и тормозной диск в работе" decoding="async" loading="lazy" width="1200" height="540"><img class="on" src="catalog-workshop.webp" srcset="catalog-workshop-480.webp 480w, catalog-workshop-800.webp 800w, catalog-workshop.webp 1200w" sizes="(max-width: 760px) 100vw, 30vw" alt="Двигатель на стенде в мастерской" decoding="async" loading="lazy" width="1200" height="1200"><img src="work-bmw.webp" srcset="work-bmw-480.webp 480w, work-bmw-800.webp 800w, work-bmw.webp 1200w" sizes="(max-width: 760px) 100vw, 30vw" alt="Диагностический сканер: поток данных" decoding="async" loading="lazy" width="1200" height="900"><img src="work-sorento.webp" srcset="work-sorento-480.webp 480w, work-sorento-800.webp 800w, work-sorento.webp 1200w" sizes="(max-width: 760px) 100vw, 30vw" alt="Автомобиль в боксе мастерской" decoding="async" loading="lazy" width="1200" height="540">
         <div class="lbl"><span class="mono" style="color:#fff">GARAGE401 · Королёв</span></div>
       </div>
     </div>
@@ -1164,7 +1283,7 @@ body{animation:pagein .75s cubic-bezier(.2,.7,.2,1) backwards}
 <section class="sec" id="works">
   <div class="wrap">
     <div class="svc-head reveal"><div><h2 class="disp">Наши работы</h2></div><p>Свежие отчёты о ремонте — с фото и видео во ВКонтакте мастерской.</p></div>
-    <div class="wks"><article class="wk reveal"><figure class="wk-ph wk-vid" data-vk="https://vk.com/video_ext.php?oid=-32402867&id=456239034&hd=2"><img src="work-santafe.webp" alt="Капитальный ремонт двигателя BMW N57 в боксе GARAGE401" loading="lazy" decoding="async" width="760" height="570"><button type="button" class="wk-play" aria-label="Смотреть видео: переборка двигателя N57"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg></button><span class="wk-dur mono">Видео · 1:48</span></figure><span class="wk-tag">Двигатель · 29 июля 2024</span><div class="wk-car">BMW 5 GT</div><h3>Капитальный ремонт N57</h3><p>Провернуло вкладыши коленвала — типовая болезнь этого мотора. Поставили модернизированный усиленный коленвал, восстановили постель в блоке цилиндров, расточили блок и заменили поршни.</p><a href="https://vk.ru/wall-32402867_138" target="_blank" rel="noopener">Пост о работе во ВКонтакте ↗</a></article><article class="wk reveal"><figure class="wk-ph"><img src="work-4.webp" alt="Kia Sorento: замена крышки ГБЦ в сборе с клапаном вентиляции картерных газов" loading="lazy" decoding="async" width="640" height="480"></figure><span class="wk-tag">Двигатель · 20 ноября 2026</span><div class="wk-car">Kia Sorento</div><h3>Течь масла: причина не в сальниках</h3><p>Масло выдавливало через прокладку и сальник из-за неисправного клапана вентиляции картерных газов. Заменили крышку ГБЦ в сборе и передний сальник коленвала, отмыли подтёки.</p><a href="https://vk.ru/wall-32402867_157" target="_blank" rel="noopener">Фото во ВКонтакте ↗</a></article><article class="wk reveal"><figure class="wk-ph"><img src="entrance-photo.webp" alt="Hyundai Santa Fe: замена шаровой опоры и обслуживание ходовой части" loading="lazy" decoding="async" width="760" height="570"></figure><span class="wk-tag">Ходовая · 30 октября 2024</span><div class="wk-car">Hyundai Santa Fe</div><h3>Большое ТО ходовой</h3><p>Передние амортизаторы с опорами и сёдла пружин, наружный ШРУС, сальник привода, масло в коробке и угловом редукторе, муфта кардана и глушитель.</p><a href="https://vk.ru/wall-32402867_149" target="_blank" rel="noopener">Видео во ВКонтакте ↗</a></article></div>
+    <div class="wks"><article class="wk reveal"><figure class="wk-ph wk-vid" data-vk="https://vk.com/video_ext.php?oid=-32402867&id=456239034&hd=2"><img src="work-santafe.webp" srcset="work-santafe-480.webp 480w, work-santafe.webp 760w" sizes="(max-width: 760px) calc(100vw - 64px), (max-width: 980px) 42vw, 29vw" alt="Капитальный ремонт двигателя BMW N57 в боксе GARAGE401" loading="lazy" decoding="async" width="760" height="570"><button type="button" class="wk-play" aria-label="Смотреть видео: переборка двигателя N57"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg></button><span class="wk-dur mono">Видео · 1:48</span></figure><span class="wk-tag">Двигатель · 29 июля 2024</span><div class="wk-car">BMW 5 GT</div><h3>Капитальный ремонт N57</h3><p>Провернуло вкладыши коленвала — типовая болезнь этого мотора. Поставили модернизированный усиленный коленвал, восстановили постель в блоке цилиндров, расточили блок и заменили поршни.</p><a href="https://vk.ru/wall-32402867_138" target="_blank" rel="noopener">Пост о работе во ВКонтакте ↗</a></article><article class="wk reveal"><figure class="wk-ph"><img src="work-4.webp" srcset="work-4-480.webp 480w, work-4.webp 640w" sizes="(max-width: 760px) calc(100vw - 64px), (max-width: 980px) 42vw, 29vw" alt="Kia Sorento: замена крышки ГБЦ в сборе с клапаном вентиляции картерных газов" loading="lazy" decoding="async" width="640" height="480"></figure><span class="wk-tag">Двигатель · 20 ноября 2026</span><div class="wk-car">Kia Sorento</div><h3>Течь масла: причина не в сальниках</h3><p>Масло выдавливало через прокладку и сальник из-за неисправного клапана вентиляции картерных газов. Заменили крышку ГБЦ в сборе и передний сальник коленвала, отмыли подтёки.</p><a href="https://vk.ru/wall-32402867_157" target="_blank" rel="noopener">Фото во ВКонтакте ↗</a></article><article class="wk reveal"><figure class="wk-ph"><img src="entrance-photo.webp" srcset="entrance-photo-480.webp 480w, entrance-photo.webp 760w" sizes="(max-width: 760px) calc(100vw - 64px), (max-width: 980px) 42vw, 29vw" alt="Hyundai Santa Fe: замена шаровой опоры и обслуживание ходовой части" loading="lazy" decoding="async" width="760" height="570"></figure><span class="wk-tag">Ходовая · 30 октября 2024</span><div class="wk-car">Hyundai Santa Fe</div><h3>Большое ТО ходовой</h3><p>Передние амортизаторы с опорами и сёдла пружин, наружный ШРУС, сальник привода, масло в коробке и угловом редукторе, муфта кардана и глушитель.</p><a href="https://vk.ru/wall-32402867_149" target="_blank" rel="noopener">Видео во ВКонтакте ↗</a></article></div>
     <div class="wk-more reveal"><a class="btn btn-ghost" href="https://vk.com/garage_401" target="_blank" rel="noopener">Все работы во ВКонтакте ↗</a></div>
   </div>
 </section>
@@ -1204,7 +1323,7 @@ body{animation:pagein .75s cubic-bezier(.2,.7,.2,1) backwards}
 <section class="sec" id="articles">
   <div class="wrap">
     <div class="svc-head reveal"><div><h2 class="disp">Статьи</h2></div><p>Разборы от мастерской: читаются прямо на странице.</p></div>
-    <div class="arts"><button type="button" class="art art-feat reveal" data-dlg="artd"><span class="art-kick">Статья мастерской</span><h3>Б/у двигатель или ремонт своего: что выбрать</h3><p>Чем рискуете, когда покупаете подержанный мотор, и как проходит переборка вашего двигателя в мастерской.</p><span class="art-more">Читать статью<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></button><a class="art reveal" href="article-planovoe-to.html"><span class="art-kick">Статья мастерской</span><h3>Плановое ТО: что входит и зачем его проходить</h3><p>Что на самом деле делают на плановом ТО и почему «просто поменять масло» — это ещё не ТО.</p><span class="art-more">Читать статью<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></a><a class="art reveal" href="article-diagnostika-avtomobilya.html"><span class="art-kick">Статья мастерской</span><h3>Диагностика автомобиля: когда нужна и как проходит</h3><p>Горит Check Engine, что-то стучит, покупаете машину с пробегом — ремонт начинается с диагностики, а не с замены деталей.</p><span class="art-more">Читать статью<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></a><a class="art reveal" href="article-podgotovka-avto-k-sezonu.html"><span class="art-kick">Статья мастерской</span><h3>Подготовка автомобиля к сезону: чек-лист</h3><p>Два раза в год машине нужна не ремонт, а профилактика. Что проверить перед зимой и перед летом.</p><span class="art-more">Читать статью<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></a><a class="art art-d2 reveal" href="https://vk.com/garage_401" target="_blank" rel="noopener"><span class="art-kick">Мы во ВКонтакте</span><h3>Свежие фото и видео работ</h3><p>Разбираем, фотографируем, показываем: что нашли, что заменили, сколько заняло по времени.</p><span class="art-more">Смотреть отчёты<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5.5 3H13v7.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></a></div>
+    <div class="arts"><button type="button" class="art art-feat reveal" data-dlg="artd"><span class="art-kick">Статья мастерской</span><h3>Б/у двигатель или ремонт своего: что выбрать</h3><p>Чем рискуете, когда покупаете подержанный мотор, и как проходит переборка вашего двигателя в мастерской.</p><span class="art-more">Читать статью<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></button><button type="button" class="art reveal" data-dlg="artd2"><span class="art-kick">Статья мастерской</span><h3>Плановое ТО: что входит и зачем его проходить</h3><p>Что на самом деле делают на плановом ТО и почему «просто поменять масло» — это ещё не ТО.</p><span class="art-more">Читать статью<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></button><button type="button" class="art reveal" data-dlg="artd3"><span class="art-kick">Статья мастерской</span><h3>Диагностика автомобиля: когда нужна и как проходит</h3><p>Горит Check Engine, что-то стучит, покупаете машину с пробегом — ремонт начинается с диагностики, а не с замены деталей.</p><span class="art-more">Читать статью<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></button><button type="button" class="art reveal" data-dlg="artd4"><span class="art-kick">Статья мастерской</span><h3>Подготовка автомобиля к сезону: чек-лист</h3><p>Дважды в год автомобилю нужна профилактика — перед зимой и летом. Что проверить, рассказываем в статье.</p><span class="art-more">Читать статью<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></button><a class="art art-d2 reveal" href="https://vk.com/garage_401" target="_blank" rel="noopener"><span class="art-kick">Мы во ВКонтакте</span><h3>Свежие фото и видео работ</h3><p>Разбираем, фотографируем, показываем: что нашли, что заменили, сколько заняло по времени.</p><span class="art-more">Смотреть отчёты<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5.5 3H13v7.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></a></div>
     
     
   </div>
@@ -1228,7 +1347,7 @@ body{animation:pagein .75s cubic-bezier(.2,.7,.2,1) backwards}
         <span class="mono">Как проехать</span>
         <h3 class="ct-h">Королёв, ул. Академика<br>Легостаева, 2</h3>
         <div class="route route-map">
-          <img src="route-map.png" alt="Схема проезда GARAGE401 по карте Заказчика: Южная улица, улица Академика Легостаева, ворота, дом 2 и маршрут к мастерской" width="3072" height="1946" loading="lazy" decoding="async">
+          <img src="route-map-display.webp" alt="Схема проезда GARAGE401 по карте Заказчика: Южная улица, улица Академика Легостаева, ворота, дом 2 и маршрут к мастерской" width="1536" height="973" loading="lazy" decoding="async">
           <a class="route-zoom" href="route-map.png" target="_blank" rel="noopener">Открыть схему крупно ↗</a>
         </div>
         <ul class="steps">
@@ -1237,8 +1356,8 @@ body{animation:pagein .75s cubic-bezier(.2,.7,.2,1) backwards}
           <li>Проезжайте прямо до конца территории: GARAGE401 — в крайнем строении справа</li>
         </ul>
         <div class="realph">
-          <figure><img src="workshop-photo.webp" alt="Въездные ворота со стороны улицы Академика Легостаева" loading="lazy" decoding="async" width="1000" height="450"><figcaption class="mono">Въезд на территорию</figcaption></figure>
-          <figure><img src="brand-footer.webp" alt="Вход в автомастерскую GARAGE401" loading="lazy" decoding="async" width="1000" height="450"><figcaption class="mono">Вход в мастерскую</figcaption></figure>
+          <figure><img src="workshop-photo.webp" srcset="workshop-photo-480.webp 480w, workshop-photo-800.webp 800w, workshop-photo.webp 1000w" sizes="(max-width: 760px) calc(100vw - 74px), (max-width: 900px) 42vw, 22vw" alt="Въездные ворота со стороны улицы Академика Легостаева" loading="lazy" decoding="async" width="1000" height="450"><figcaption class="mono">Въезд на территорию</figcaption></figure>
+          <figure><img src="brand-footer.webp" srcset="brand-footer-480.webp 480w, brand-footer-800.webp 800w, brand-footer.webp 1000w" sizes="(max-width: 760px) calc(100vw - 74px), (max-width: 900px) 42vw, 22vw" alt="Вход в автомастерскую GARAGE401" loading="lazy" decoding="async" width="1000" height="450"><figcaption class="mono">Вход в мастерскую</figcaption></figure>
         </div>
         <div style="display:flex;gap:10px;margin-top:30px;flex-wrap:wrap">
           <a class="btn btn-ghost" href="https://yandex.ru/maps/org/garazh_401/180028185090/" target="_blank" rel="noopener">Маршрут в Яндекс Картах ↗</a>
@@ -1279,6 +1398,76 @@ body{animation:pagein .75s cubic-bezier(.2,.7,.2,1) backwards}
 <div class="artd-cta"><a class="btn btn-red" href="tel:+79670099842">Позвонить мастеру</a><span>+7 967 009-98-42 · ежедневно 09:00–21:00</span></div>
 
 </div></dialog>
+<dialog id="artd2" class="artd" aria-labelledby="artd2-h"><div class="artd-in">
+<button type="button" class="artd-x" data-close aria-label="Закрыть статью"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16" stroke="currentColor" stroke-width="2.4"/></svg></button>
+<span class="kick">Статья мастерской</span>
+<h2 id="artd2-h">Плановое ТО: что входит и зачем его проходить</h2>
+<p>Плановое техническое обслуживание — это не «поменять масло и поехать дальше». Это полный осмотр автомобиля по регламенту: мастер проверяет узлы, которые изнашиваются постепенно и не напоминают о себе, пока не сломаются посреди дороги.</p>
+<h3>Что проверяют на ТО</h3>
+<ol>
+<li><b>Масло и фильтры двигателя</b> — основа основ, их меняют при каждом визите.</li>
+<li><b>Тормоза</b> — колодки, диски, шланги и уровень тормозной жидкости.</li>
+<li><b>Ходовая</b> — сайлентблоки, шаровые опоры, стойки стабилизатора, пыльники.</li>
+<li><b>Жидкости</b> — охлаждающая, тормозная, омывающая: уровень и состояние.</li>
+<li><b>Аккумулятор и свет</b> — заряд, клеммы, все лампы снаружи.</li>
+<li><b>Ремни и патрубки</b> — трещины и потёки видны до того, как деталь порвётся.</li>
+</ol>
+<h3>Как часто проходить</h3>
+<p>Ориентир — регламент производителя: обычно раз в год или каждые 10–15 тысяч километров. Если машина ездит в основном по городу, стоит в пробках и заводится зимой в мороз, это тяжёлый режим — интервал лучше сократить, а не растягивать.</p>
+<h3>Что даёт регулярное ТО</h3>
+<p>Спокойствие: вы знаете реальное состояние машины, а не догадываетесь. Экономию: изношенная деталь, найденная вовремя, не тянет за собой соседние. И безопасность: тормоза и рулевое — не те узлы, с которыми экспериментируют.</p>
+<h3>Как это проходит у нас</h3>
+<p>Сначала осмотр и диагностика, затем честный список: что действительно пора менять, а с чем можно спокойно поездить. Лишнего не предлагаем: если деталь ещё послужит, мы так и скажем. На слесарные работы даём бессрочную гарантию.</p>
+<p class="artd-sum">Принимаем ежедневно с 09:00 до 21:00, Королёв, ул. Академика Легостаева, 2. Точный объём работ для вашей модели мастер назовёт после осмотра.</p>
+<div class="artd-cta"><a class="btn btn-red" href="tel:+79670099842">Записаться на ТО</a><span>+7 967 009-98-42 · ежедневно 09:00–21:00</span><a class="btn btn-ghost" href="article-planovoe-to.html">Полная версия статьи ↗</a></div>
+</div></dialog>
+<dialog id="artd3" class="artd" aria-labelledby="artd3-h"><div class="artd-in">
+<button type="button" class="artd-x" data-close aria-label="Закрыть статью"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16" stroke="currentColor" stroke-width="2.4"/></svg></button>
+<span class="kick">Статья мастерской</span>
+<h2 id="artd3-h">Диагностика автомобиля: когда нужна и как проходит</h2>
+<p>Горит Check Engine, появился стук, машина тянет в сторону — в этих случаях правильный ремонт начинается с диагностики, а не с замены деталей наугад. Диагностика отвечает на вопрос «что именно сломалось» и не даёт поменять лишнего.</p>
+<h3>Когда нужна диагностика</h3>
+<ol>
+<li><b>Лампа на панели</b> — Check Engine, ABS, подушки безопасности.</li>
+<li><b>Новые звуки</b> — стук, скрип, гул, свист, вибрация на скорости.</li>
+<li><b>Поведение машины</b> — тянет в сторону, плохо заводится, вырос расход топлива.</li>
+<li><b>Покупка машины с пробегом</b> — проверить до сделки, а не после.</li>
+<li><b>После удара</b> — яма, бордюр, ДТП: подвеска и рулевое проверяются сразу.</li>
+</ol>
+<h3>Это не только «подключить компьютер»</h3>
+<p>Сканер считывает ошибки блоков управления — но это только верхушка. Ошибка «пропуски зажигания в цилиндре» не скажет, в чём причина: свеча, катушка, форсунка или компрессия. Поэтому после считывания мастер проверяет подозрительный узел физически: люфты, потёки, состояние деталей, при необходимости — тест-драйв.</p>
+<h3>Что вы получаете</h3>
+<p>Понятное объяснение без «страшилок»: что случилось, что нужно сделать сейчас, а с чем можно спокойно поездить и понаблюдать. Дальше решение за вами: ремонтироваться сразу или вернуться позже — лишнего мы не навязываем.</p>
+<p class="artd-sum">Диагностика и ремонт — ежедневно с 09:00 до 21:00, Королёв, ул. Академика Легостаева, 2. На слесарные работы даём бессрочную гарантию.</p>
+<div class="artd-cta"><a class="btn btn-red" href="tel:+79670099842">Записаться на диагностику</a><span>+7 967 009-98-42 · ежедневно 09:00–21:00</span><a class="btn btn-ghost" href="article-diagnostika-avtomobilya.html">Полная версия статьи ↗</a></div>
+</div></dialog>
+<dialog id="artd4" class="artd" aria-labelledby="artd4-h"><div class="artd-in">
+<button type="button" class="artd-x" data-close aria-label="Закрыть статью"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16" stroke="currentColor" stroke-width="2.4"/></svg></button>
+<span class="kick">Статья мастерской</span>
+<h2 id="artd4-h">Подготовка автомобиля к сезону: чек-лист</h2>
+<p>Дважды в год автомобилю нужна профилактика. Сезонная подготовка занимает немного времени, но избавляет от самых частых «сюрпризов»: севшего аккумулятора в первый мороз и перегрева в летней пробке.</p>
+<h3>Перед зимой</h3>
+<ol>
+<li><b>Шины</b> — зимний комплект и правильное давление.</li>
+<li><b>Аккумулятор</b> — на морозе он теряет заметную часть ёмкости; слабый летом, зимой может не крутануть.</li>
+<li><b>Антифриз</b> — уровень и плотность, чтобы система не замёрзла.</li>
+<li><b>Омывайка и щётки</b> — зимнее стекло моют постоянно.</li>
+<li><b>Свет</b> — дни короче, фары и стопы должны работать идеально.</li>
+<li><b>Замки и уплотнители</b> — смазать до морозов, а не после того, как дверь примерзла.</li>
+</ol>
+<h3>Перед летом</h3>
+<ol>
+<li><b>Кондиционер</b> — проверка и заправка до жары, а не в очереди первого жаркого дня.</li>
+<li><b>Охлаждение</b> — радиаторы, вентиляторы, антифриз: в пробках мотор греется сильнее.</li>
+<li><b>Летние шины и развал-схождение</b> — чтобы резина служила дольше.</li>
+<li><b>Тормозная жидкость</b> — в жару нагрузка на тормоза выше.</li>
+</ol>
+<h3>Зачем заранее</h3>
+<p>Первая неделя морозов — очереди на замену аккумуляторов, первое потепление — очереди на шиномонтаж. Подготовленная заранее машина просто ездит, пока остальные ждут.</p>
+<p class="artd-sum">Подготовить машину к сезону можно у нас: Королёв, ул. Академика Легостаева, 2, ежедневно 09:00–21:00. Мастер осмотрит и честно скажет, что готово, а что требует внимания.</p>
+<div class="artd-cta"><a class="btn btn-red" href="tel:+79670099842">Записаться на осмотр</a><span>+7 967 009-98-42 · ежедневно 09:00–21:00</span><a class="btn btn-ghost" href="article-podgotovka-avto-k-sezonu.html">Полная версия статьи ↗</a></div>
+</div></dialog>
+
 
 
 
@@ -3175,7 +3364,7 @@ document.querySelectorAll('.wk-vid').forEach(function(f){
   f.addEventListener('click',function(){
     if(f.dataset.done)return; f.dataset.done='1';
     var i=document.createElement('video');
-    i.src='bmw_n57.mp4';
+    i.src='video/bmw_n57.mp4';
     i.controls=true; i.autoplay=true; i.playsInline=true; i.preload='metadata';
     i.style.cssText='position:absolute;inset:0;width:100%;height:100%;background:#000;object-fit:contain';
     f.innerHTML=''; f.appendChild(i);
